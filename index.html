@@ -1,175 +1,297 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Felicity by Hot Mess | Making Smart Hoods Even Smarter</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Felicity by Hot Mess | The app that sees the hood before the fire does</title>
+<meta name="description" content="Felicity by Hot Mess: smart hood exhaust monitoring and control for commercial kitchens. Live sensor data, fan control, alerts and compliance reports.">
+<meta property="og:title" content="Felicity by Hot Mess">
+<meta property="og:description" content="Felicity by Hot Mess: smart hood exhaust monitoring and control for commercial kitchens. Live sensor data, fan control, alerts and compliance reports.">
+<meta property="og:image" content="assets/kitchen.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}body{margin:0;background:#0A0A0B}img,video{max-width:100%}
+a{color:#F5C53D}a:hover{color:#F8D873}
+@media (max-width: 760px){.hero-shade{background:rgba(10,10,11,0.8)!important}}
+</style>
 </head>
 <body>
-  <nav class="navbar">
-    <div class="nav-container">
-      <a href="#home" class="logo-link">
-        <img src="logo.webp" alt="Felicity by Hot Mess" class="nav-logo">
-      </a>
-      <ul class="nav-links">
-        <li><a href="#features">Features</a></li>
-        <li><a href="#dashboards">Dashboards</a></li>
-        <li><a href="#app">The App</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact" class="nav-cta">Get Started</a></li>
-      </ul>
-      <button class="menu-toggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
+<div style="background: #0A0A0B; color: #ECE9E4; font-family: Inter, system-ui, sans-serif; min-height: 100vh">
+
+<div style="position: relative; overflow: hidden">
+<img src="assets/kitchen.jpg" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top">
+<div class="hero-shade" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,10,11,0) 70%, #0A0A0B 100%), linear-gradient(90deg, rgba(10,10,11,0.93) 0%, rgba(10,10,11,0.85) 38%, rgba(10,10,11,0.15) 56%, rgba(10,10,11,0.1) 72%, rgba(10,10,11,0.35) 100%)"></div>
+<div style="position: relative">
+<header style="max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+  <a href="#" style="display: flex; flex-direction: column; align-items: flex-end; gap: 2px; text-decoration: none"><img src="assets/logo.png" alt="Felicity" style="height: 48px; width: auto; display: block"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #F5C53D">by Hot Mess</span></a>
+  <nav style="display: flex; flex-wrap: wrap; gap: 28px; align-items: center; font-size: 15px">
+    <a href="#features" style="color: #B9B4AD; text-decoration: none">Features</a>
+    <a href="#product" style="color: #B9B4AD; text-decoration: none">The app</a>
+    <a href="#how" style="color: #B9B4AD; text-decoration: none">How it works</a>
+    <a href="#pricing" style="color: #B9B4AD; text-decoration: none">Pricing</a>
+    <a href="#about" style="color: #B9B4AD; text-decoration: none">About</a>
+    <a href="#cta" style="background: #CB2927; color: #FFFFFF; text-decoration: none; padding: 12px 20px; border-radius: 8px; font-weight: 600">Get early access</a>
   </nav>
+</header>
 
-  <header id="home" class="hero">
-    <div class="hero-bg"></div>
-    <div class="hero-content">
-      <img src="logo.webp" alt="Felicity Logo" class="hero-logo">
-      <h1 class="hero-title">The app that sees the hood<br>before the fire does.</h1>
-      <p class="hero-subtitle">Real-time grease load monitoring, predictive cleaning schedules, and multi-site visibility. Built by Hot Mess for commercial kitchens that can’t afford surprises.</p>
-      <div class="hero-buttons">
-        <a href="#app" class="btn btn-primary">Explore the App</a>
-        <a href="#features" class="btn btn-secondary">See Features</a>
+<section style="max-width: 1200px; margin: 0 auto; padding: 72px 32px 96px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+  <div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+    <span style="align-self: flex-start; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #F5C53D; border: 1px solid #5A4A26; padding: 8px 14px; border-radius: 999px">Smart exhaust control for commercial kitchens</span>
+    <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(40px, 5.5vw, 68px); line-height: 1.04; letter-spacing: -0.02em; color: #FFFFFF">The app that sees the hood <span style="color: #E5453F">before the fire does.</span></h1>
+    <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #B9B4AD; max-width: 520px">Felicity connects to your commercial kitchen’s exhaust hoods and fans so you can see airflow, heat and filter health in real time, and let the system adjust itself while your kitchen works.</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; padding-top: 8px">
+      <a href="#cta" style="background: #CB2927; color: #FFFFFF; text-decoration: none; padding: 16px 26px; border-radius: 10px; font-weight: 600; font-size: 16px">Get early access</a>
+      <a href="#features" style="color: #F5C53D; text-decoration: none; padding: 16px 26px; border-radius: 10px; font-weight: 600; font-size: 16px; border: 1px solid #5A4A26">See features</a>
+    </div>
+  </div>
+
+  <div style="flex: 1 1 440px; min-width: 0; align-self: flex-end; margin-top: clamp(0px, 17vw, 240px); background: rgba(19,19,21,0.92); border: 1px solid #26262A; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 20px">
+    <div style="display: flex; justify-content: space-between; align-items: center">
+      <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 17px; color: #FFFFFF">Main line hood</span>
+      <span style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #9FD8A8"><span style="width: 8px; height: 8px; border-radius: 50%; background: #5CC46E"></span>Running · Auto</span>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
+      <div style="background: #1B1B1E; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 6px">
+        <span style="font-size: 12px; color: #8E8A84">Fan speed</span>
+        <span style="font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600; color: #FFFFFF">68%</span>
+      </div>
+      <div style="background: #1B1B1E; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 6px">
+        <span style="font-size: 12px; color: #8E8A84">Duct temp</span>
+        <span style="font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600; color: #F5C53D">142°F</span>
+      </div>
+      <div style="background: #1B1B1E; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 6px">
+        <span style="font-size: 12px; color: #8E8A84">Airflow</span>
+        <span style="font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600; color: #FFFFFF">2,450 CFM</span>
       </div>
     </div>
-  </header>
-
-  <section id="features" class="features">
-    <div class="container">
-      <h2 class="section-title">See the Hood Before It Becomes a Problem</h2>
-      <p class="section-subtitle">Optical grease sensors, pressure differential, temperature, and dynamic scheduling — all in one place.</p>
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon">📊</div>
-          <h3>Live Grease Load</h3>
-          <p>Optical sensors track grease film and particle concentration in the duct and plenum. Know the exact load before it becomes a fire risk.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">📅</div>
-          <h3>Dynamic Cleaning Calendar</h3>
-          <p>Schedules adjust automatically based on appliance type, cooking volume, and actual grease buildup — not just fixed intervals.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🔔</div>
-          <h3>Real-Time Alerts</h3>
-          <p>Instant notifications for high grease load, temperature spikes, or airflow issues. Sent to the right people at the right time.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🏢</div>
-          <h3>Multi-Site Portfolio</h3>
-          <p>One dashboard for every location. See grease load, sensor status, and overdue cleanings across your entire network.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">✅</div>
-          <h3>NFPA 96 Compliance</h3>
-          <p>Automated reports, audit trails, and inspection readiness. Built to keep fire marshals and insurance companies happy.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">📱</div>
-          <h3>Mobile + Web</h3>
-          <p>Control and monitor from the line or the office. Hood cleaner app for technicians, manager dashboard for operators.</p>
-        </div>
+    <div style="background: #1B1B1E; border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 12px">
+      <span style="font-size: 12px; color: #8E8A84">Fan response to cooking heat</span>
+      <svg viewBox="0 0 400 110" style="width: 100%; height: 110px" aria-hidden="true">
+        <path d="M0 90 C40 88 60 80 90 70 S150 30 190 34 S260 70 300 52 S360 20 400 26" fill="none" stroke="#CB2927" stroke-width="3"></path>
+        <path d="M0 96 C50 95 70 90 100 82 S160 52 200 54 S270 80 310 66 S370 44 400 46" fill="none" stroke="#F5C53D" stroke-width="2" stroke-dasharray="5 5"></path>
+      </svg>
+      <div style="display: flex; gap: 20px; font-size: 12px; color: #B9B4AD">
+        <span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 3px; background: #CB2927"></span>Heat load</span>
+        <span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 3px; background: #F5C53D"></span>Fan speed</span>
       </div>
     </div>
-  </section>
+    <div style="display: flex; align-items: center; gap: 12px; background: #221A0E; border: 1px solid #5A4A26; border-radius: 12px; padding: 14px 16px">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F5C53D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4M12 17h.01"></path><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"></path></svg>
+      <span style="font-size: 14px; color: #ECE9E4">Grease filters due for cleaning soon</span>
+    </div>
+  </div>
+</section>
+</div>
+</div>
 
-  <section id="dashboards" class="dashboards">
-    <div class="container">
-      <h2 class="section-title">See It In Action</h2>
-      <p class="section-subtitle">Mobile control for the line. Full dashboards for managers. Multi-site visibility for operators.</p>
-      
-      <div class="dashboard-showcase">
-        <div class="dashboard-item">
-          <img src="imagine_images/489e918c-29ac-4de7-9879-99f024031397.webp" alt="Felicity Mobile App">
-          <h3>Mobile App</h3>
-          <p>Fan speed, temperature, grease filter status, and one-tap controls — right from the line.</p>
-        </div>
-        <div class="dashboard-item">
-          <img src="imagine_images/b637b9fa-9a61-453e-8c93-3c03aeb635eb.webp" alt="Felicity Web Dashboard">
-          <h3>Kitchen Dashboard</h3>
-          <p>Live grease load, sensor status, cleaning calendar, and alerts for a single location.</p>
-        </div>
-        <div class="dashboard-item">
-          <img src="imagine_images/7b1922a3-c275-496d-90bb-6ad1bff16d7e.webp" alt="Multi-Site Overview">
-          <h3>Multi-Site Overview</h3>
-          <p>Map view, site performance, and priority alerts across every location in your network.</p>
-        </div>
-        <div class="dashboard-item">
-          <img src="imagine_images/42ffcdad-4214-471e-b400-e6b4d4e21905.webp" alt="Portfolio Overview">
-          <h3>Portfolio View</h3>
-          <p>Track grease accumulation trends and cleaning status for your entire portfolio at a glance.</p>
-        </div>
+<section id="why" style="max-width: 1200px; margin: 0 auto; padding: 96px 32px 0; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+  <img src="assets/fire.jpg" alt="Grease fire flaring up from a fryer into a commercial kitchen hood" style="flex: 1 1 520px; min-width: 0; width: 100%; height: auto; display: block; border-radius: 20px; border: 1px solid #4A1A1D">
+  <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+    <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #E5453F">Why it matters</span>
+    <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 46px); line-height: 1.1; color: #FFFFFF">Kitchen fires start where no one is looking.</h2>
+    <p style="margin: 0; font-size: 18px; line-height: 1.65; color: #B9B4AD">Grease builds up inside hoods, filters and ducts, out of sight. Heat climbs, airflow drops, and a busy service can turn it into a fire in seconds.</p>
+    <p style="margin: 0; font-size: 18px; line-height: 1.65; color: #ECE9E4">Felicity watches the hood for you, live, so you see the warning signs first.</p>
+  </div>
+</section>
+
+<section id="product" style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 40px">
+  <div style="display: flex; flex-direction: column; gap: 16px; max-width: 680px">
+    <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #F5C53D">The app</span>
+    <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 46px); line-height: 1.1; color: #FFFFFF">Every hood in your network, at a glance.</h2>
+    <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #B9B4AD">Live grease load, sensor status and dynamic cleaning dates on the web dashboard and on your phone.</p>
+    <span style="align-self: flex-start; font-size: 14px; font-weight: 600; color: #F5C53D; background: #221A0E; border: 1px solid #5A4A26; padding: 10px 16px; border-radius: 999px">Coming soon to iOS &amp; Android</span>
+  </div>
+  <img src="assets/app.jpg" alt="Felicity web dashboard and mobile app showing real-time grease load, live sensor status and next cleaning date" style="width: 100%; height: auto; display: block; border-radius: 16px; border: 1px solid #26262A">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px">
+    <figure style="margin: 0; display: flex; flex-direction: column; gap: 14px">
+      <img src="assets/portfolio.jpg" alt="Felicity portfolio overview listing sites with grease load, appliance volume, next clean date and status" style="width: 100%; height: auto; display: block; border-radius: 16px; border: 1px solid #26262A">
+      <figcaption style="font-size: 15px; line-height: 1.5; color: #B9B4AD"><strong style="color: #FFFFFF; font-weight: 600">Portfolio overview.</strong> Grease load, next clean and status for every site, sorted by risk.</figcaption>
+    </figure>
+    <figure style="margin: 0; display: flex; flex-direction: column; gap: 14px">
+      <img src="assets/multisite.jpg" alt="Felicity multi-site overview with a map of sites colored by grease load and priority alerts" style="width: 100%; height: auto; display: block; border-radius: 16px; border: 1px solid #26262A">
+      <figcaption style="font-size: 15px; line-height: 1.5; color: #B9B4AD"><strong style="color: #FFFFFF; font-weight: 600">Multi-site map.</strong> Spot high grease load and overdue cleanings across your whole network.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="features" style="border-top: 1px solid #1F1F22; background: #0E0E10">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 56px">
+    <div style="display: flex; flex-direction: column; gap: 16px; max-width: 640px">
+      <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #F5C53D">Features</span>
+      <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 46px); line-height: 1.1; color: #FFFFFF">Everything your exhaust system does, on one screen.</h2>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+      <div style="background: #131315; border: 1px solid #26262A; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+        <div style="width: 48px; height: 48px; border-radius: 12px; background: #2A1012; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E5453F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"></path></svg></div>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; color: #FFFFFF">Real-time monitoring</h3>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #B9B4AD">Watch fan speed, duct temperature and airflow live for every hood, from your phone or the office.</p>
+      </div>
+      <div style="background: #131315; border: 1px solid #26262A; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+        <div style="width: 48px; height: 48px; border-radius: 12px; background: #2A2110; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F5C53D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"></path></svg></div>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; color: #FFFFFF">Automatic fan control</h3>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #B9B4AD">Sensors detect heat and smoke from the cooking line, and Felicity ramps fans up or down to match.</p>
+      </div>
+      <div style="background: #131315; border: 1px solid #26262A; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+        <div style="width: 48px; height: 48px; border-radius: 12px; background: #2A1012; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E5453F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"></path></svg></div>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; color: #FFFFFF">Maintenance alerts</h3>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #B9B4AD">Get notified when filters need cleaning, a fan underperforms or something needs a technician.</p>
+      </div>
+      <div style="background: #131315; border: 1px solid #26262A; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+        <div style="width: 48px; height: 48px; border-radius: 12px; background: #2A2110; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F5C53D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9z"></path></svg></div>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; color: #FFFFFF">Energy savings</h3>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #B9B4AD">Fans run only as hard as the kitchen needs, so you stop paying to exhaust conditioned air during quiet hours.</p>
+      </div>
+      <div style="background: #131315; border: 1px solid #26262A; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+        <div style="width: 48px; height: 48px; border-radius: 12px; background: #2A1012; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E5453F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg></div>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; color: #FFFFFF">Multi-location dashboard</h3>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #B9B4AD">Manage every kitchen and every hood from one account, with a status view across all sites.</p>
+      </div>
+      <div style="background: #131315; border: 1px solid #26262A; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+        <div style="width: 48px; height: 48px; border-radius: 12px; background: #2A2110; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F5C53D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6M9 15l2 2 4-4"></path></svg></div>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; color: #FFFFFF">Service &amp; inspection logs</h3>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #B9B4AD">Keep a dated record of cleanings, repairs and system activity, ready when inspectors or insurers ask.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="app" class="app-section">
-    <div class="container app-container">
-      <div class="app-text">
-        <h2 class="section-title">The Felicity App</h2>
-        <p class="section-subtitle">Designed for cooks who don't have time for complicated software.</p>
-        <ul class="app-features">
-          <li>One-tap fan speed and light control</li>
-          <li>Live filter and system health dashboard</li>
-          <li>Push notifications for maintenance</li>
-          <li>Multi-hood support for larger kitchens</li>
-          <li>Dark mode that matches the line</li>
-        </ul>
-        <div class="app-badges">
-          <span class="badge">Coming Soon to iOS & Android</span>
-        </div>
+<section id="how" style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 48px">
+  <div style="display: flex; flex-direction: column; gap: 16px; max-width: 640px">
+    <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #F5C53D">How it works</span>
+    <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 46px); line-height: 1.1; color: #FFFFFF">Up and running in three steps.</h2>
+  </div>
+  <img src="assets/system.jpg" alt="Felicity system diagram: duct and plenum grease sensors, pressure and temperature sensors and an IoT gateway send data to the Felicity cloud, which feeds the mobile app and web dashboard" style="width: 100%; height: auto; display: block; border-radius: 16px; border: 1px solid #26262A">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px">
+    <div style="display: flex; flex-direction: column; gap: 12px; border-top: 2px solid #CB2927; padding-top: 24px">
+      <span style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #F5C53D">01</span>
+      <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; color: #FFFFFF">Connect your hoods</h3>
+      <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #B9B4AD">Felicity installs as a complete sensor package that reads your hood system’s data and metrics live.</p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 12px; border-top: 2px solid #CB2927; padding-top: 24px">
+      <span style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #F5C53D">02</span>
+      <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; color: #FFFFFF">Set your preferences</h3>
+      <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #B9B4AD">Choose operating hours, alert contacts and how aggressively fans should respond to heat.</p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 12px; border-top: 2px solid #CB2927; padding-top: 24px">
+      <span style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #F5C53D">03</span>
+      <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; color: #FFFFFF">Let Felicity run it</h3>
+      <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #B9B4AD">The system adjusts itself through service while you keep an eye on everything from the app.</p>
+    </div>
+  </div>
+</section>
+
+<section id="tour" style="max-width: 1200px; margin: 0 auto; padding: 0 32px 96px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center; justify-content: center">
+  <video src="assets/felicity-tour.mp4" poster="assets/tour-poster.jpg" controls playsinline preload="metadata" aria-label="Felicity promo video" style="flex: 0 1 340px; width: 340px; max-width: 100%; aspect-ratio: 9 / 16; border-radius: 20px; border: 1px solid #26262A; background: #000000"></video>
+  <div style="flex: 1 1 380px; min-width: 0; max-width: 520px; display: flex; flex-direction: column; gap: 16px">
+    <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #F5C53D">Watch the tour</span>
+    <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.15; color: #FFFFFF">Felicity in 24 seconds.</h2>
+    <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #B9B4AD">From the sensors in the hood to the dashboard on your screen: a quick look at how Felicity keeps commercial kitchens cleaner and safer.</p>
+  </div>
+</section>
+
+<section id="pricing" style="border-top: 1px solid #1F1F22; background: #0E0E10">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 48px">
+  <div style="display: flex; flex-direction: column; gap: 16px; max-width: 680px">
+    <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #F5C53D">Pricing</span>
+    <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 46px); line-height: 1.1; color: #FFFFFF">A plan for every kitchen.</h2>
+    <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #B9B4AD">From a single location to a national portfolio.</p>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; align-items: stretch">
+    <div style="background: #131315; border: 1px solid #26262A; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 24px">
+      <div style="display: flex; flex-direction: column; gap: 8px">
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700; color: #FFFFFF">Basic</h3>
+        <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #B9B4AD">For a single kitchen getting started with smart monitoring.</p>
       </div>
-      <div class="app-visual">
-        <img src="imagine_images/fcb11109-bdd3-4502-9558-a6bd3be15fca.webp" alt="Felicity App Interface" class="phone-mockup">
+      <div style="display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap">
+        <span style="font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; color: #F5C53D; line-height: 1">$59–$89</span>
+        <span style="font-size: 15px; color: #8E8A84">per month</span>
       </div>
+      <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 15px; line-height: 1.5; color: #ECE9E4; flex-grow: 1">
+        <li style="display: flex; gap: 10px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5C53D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>Live readings: CFM, air velocity, barometric and static pressure, hood and room temperature</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5C53D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>Fan control: on/off</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5C53D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>Variable fan speed</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5C53D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>Temperature sensor for automatic on/off</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5C53D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>Compliance logs and reports</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5C53D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>Energy reports</span></li>
+      </ul>
+      <a href="#cta" style="background: transparent; color: #F5C53D; border: 1px solid #5A4A26; text-decoration: none; text-align: center; padding: 15px 20px; border-radius: 10px; font-weight: 600; font-size: 16px">Get started</a>
     </div>
-  </section>
 
-  <section id="about" class="about">
-    <div class="container">
-      <h2 class="section-title">From the Line to the Code</h2>
-      <div class="about-content">
-        <p>Felicity is built by <strong>Hot Mess LLC</strong> — the same team that installs, repairs, and certifies commercial grease exhaust and makeup air systems across Middle Tennessee.</p>
-        <p>We spent years on the line and in the ducts. We know what fails at 7 PM on a Friday. Felicity is the smart layer that keeps your hood from becoming the next hot mess.</p>
-        <p class="about-tagline">Your kitchen is a hot mess. Good. Now make it smarter.</p>
-        <a href="https://hotmess.llc" target="_blank" class="btn btn-secondary">Visit Hot Mess LLC</a>
+    <div style="background: #170D0E; border: 2px solid #CB2927; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 24px">
+      <div style="display: flex; flex-direction: column; gap: 8px">
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700; color: #FFFFFF">Professional</h3>
+        <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #B9B4AD">For kitchens that need deeper sensing and filter alerts.</p>
       </div>
+      <div style="display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap">
+        <span style="font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; color: #F5C53D; line-height: 1">$99–$149</span>
+        <span style="font-size: 15px; color: #8E8A84">per month</span>
+      </div>
+      <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 15px; line-height: 1.5; color: #ECE9E4; flex-grow: 1">
+        <li style="display: flex; gap: 10px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5C53D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>Everything in Basic</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5C53D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>Ductwork temperature and airflow resistance</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5C53D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>Solid and liquid accumulation sensors</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5C53D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>CO and CO₂ sensors for gas and fuel</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5C53D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>Filter load notifications</span></li>
+      </ul>
+      <a href="#cta" style="background: #CB2927; color: #FFFFFF; border: 1px solid #CB2927; text-decoration: none; text-align: center; padding: 15px 20px; border-radius: 10px; font-weight: 600; font-size: 16px">Get started</a>
     </div>
-  </section>
 
-  <section id="contact" class="contact">
-    <div class="container">
-      <h2 class="section-title">Ready to Make Your Hood Smarter?</h2>
-      <p class="section-subtitle">Join the waitlist or talk to the team about bringing Felicity to your kitchen.</p>
-      <form class="contact-form" id="contactForm">
-        <input type="text" placeholder="Your Name" required>
-        <input type="email" placeholder="Email Address" required>
-        <input type="text" placeholder="Restaurant / Kitchen Name">
-        <textarea placeholder="Tell us about your setup..." rows="4"></textarea>
-        <button type="submit" class="btn btn-primary">Request Early Access</button>
-      </form>
-      <p class="form-note">We'll be in touch soon. No spam, just smart hoods.</p>
+    <div style="background: #131315; border: 1px solid #26262A; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 24px">
+      <div style="display: flex; flex-direction: column; gap: 8px">
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700; color: #FFFFFF">Enterprise</h3>
+        <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #B9B4AD">For multi-site operators and building integrations.</p>
+      </div>
+      <div style="display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap">
+        <span style="font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; color: #FFFFFF; line-height: 1">Custom</span>
+        <span style="font-size: 15px; color: #8E8A84">pricing built for you</span>
+      </div>
+      <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 15px; line-height: 1.5; color: #ECE9E4; flex-grow: 1">
+        <li style="display: flex; gap: 10px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5C53D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>Everything in Professional</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5C53D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>Multi-site dashboard</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5C53D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>Energy and governance reporting</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5C53D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span>API access and BMS integration</span></li>
+      </ul>
+      <a href="#cta" style="background: transparent; color: #F5C53D; border: 1px solid #5A4A26; text-decoration: none; text-align: center; padding: 15px 20px; border-radius: 10px; font-weight: 600; font-size: 16px">Contact sales</a>
     </div>
-  </section>
 
-  <footer>
-    <div class="container footer-content">
-      <img src="logo.webp" alt="Felicity" class="footer-logo">
-      <p>&copy; 2026 Felicity by Hot Mess LLC. All rights reserved.</p>
-      <p class="footer-links">
-        <a href="https://hotmess.llc" target="_blank">Hot Mess LLC</a> · 
-        Nashville, TN
-      </p>
+  </div>
+  </div>
+</section>
+
+<section id="about" style="max-width: 1200px; margin: 0 auto; padding: 0 32px 96px">
+  <div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start; border-top: 1px solid #1F1F22; padding-top: 96px">
+    <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+      <div style="display: flex; flex-direction: column; gap: 16px">
+        <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #F5C53D">About</span>
+        <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 46px); line-height: 1.1; color: #FFFFFF">From the line to the code.</h2>
+      </div>
+      <img src="assets/cover.jpg" alt="Felicity by Hot Mess promotional cover: chefs and fire inspectors with a manager holding the Felicity app" style="width: 100%; max-width: 380px; height: auto; display: block; border-radius: 16px; border: 1px solid #26262A">
     </div>
-  </footer>
+    <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 20px; font-size: 18px; line-height: 1.65; color: #B9B4AD">
+      <p style="margin: 0">Felicity is built by <strong style="color: #FFFFFF; font-weight: 600">Hot Mess LLC</strong>, the same team that installs, repairs and certifies commercial grease exhaust and makeup air systems across Middle Tennessee.</p>
+      <p style="margin: 0">We spent years on the line and in the ducts. We know what fails at 7 PM on a Friday. Felicity is the smart layer that keeps your hood from becoming the next hot mess.</p>
+      <p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 600; color: #F5C53D">Your kitchen is a hot mess. Good. Now make it smarter.</p>
+      <a href="https://hotmess.llc" style="align-self: flex-start; color: #F5C53D; text-decoration: none; padding: 14px 22px; border-radius: 10px; font-weight: 600; font-size: 16px; border: 1px solid #5A4A26">Visit Hot Mess LLC</a>
+    </div>
+  </div>
+</section>
 
-  <script src="script.js"></script>
+<section id="cta" style="max-width: 1200px; margin: 0 auto; padding: 0 32px 96px">
+  <div style="background: #140B0C; border: 1px solid #4A1A1D; border-radius: 24px; padding: 64px 40px; display: flex; flex-direction: column; align-items: center; gap: 28px">
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; max-width: 600px">
+      <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.15; color: #FFFFFF">Ready to make your hood smarter?</h2>
+      <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #B9B4AD">Join the waitlist or talk to the team about bringing Felicity to your kitchen.</p>
+    </div>
+    <form action="https://formsubmit.co/Services@hotmess.llc" method="POST" style="width: 100%; max-width: 640px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px">
+      <input type="hidden" name="_subject" value="New Felicity waitlist sign-up"><input type="hidden" name="_template" value="table">
+      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500; color: #ECE9E4">Your name<input type="text" name="name" required style="width: 100%; box-sizing: border-box; background: #131315; border: 1px solid #33333A; border-radius: 10px; padding: 14px 16px; font: inherit; font-size: 16px; color: #FFFFFF"></label>
+      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500; color: #ECE9E4">Email address<input type="email" name="email" required style="width: 100%; box-sizing: border-box; background: #131315; border: 1px solid #33333A; border-radius: 10px; padding: 14px 16px; font: inherit; font-size: 16px; color: #FFFFFF"></label>
+      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500; color: #ECE9E4; grid-column: 1 / -1">Restaurant or kitchen name<input type="text" name="kitchen" style="width: 100%; box-sizing: border-box; background: #131315; border: 1px solid #33333A; border-radius: 10px; padding: 14px 16px; font: inherit; font-size: 16px; color: #FFFFFF"></label>
+      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500; color: #ECE9E4; grid-column: 1 / -1">Tell us about your setup<textarea name="setup" rows="4" style="width: 100%; box-sizing: border-box; background: #131315; border: 1px solid #33333A; border-radius: 10px; padding: 14px 16px; font: inherit; font-size: 16px; color: #FFFFFF; resize: vertical"></textarea></label>
+      <button type="submit" style="grid-column: 1 / -1; background: #CB2927; color: #FFFFFF; border: none; border-radius: 10px; padding: 16px 24px; font: inherit; font-size: 16px; font-weight: 600; cursor: pointer">Request early access</button>
+    </form>
+    <p style="margin: 0; font-size: 14px; color: #8E8A84">We'll be in touch soon. No spam, just smart hoods.</p>
+  </div>
+</section>
+
+<footer style="border-top: 1px solid #1F1F22">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; font-size: 14px; color: #8E8A84">
+    <img src="assets/logo.png" alt="Felicity" style="height: 36px; width: auto; display: block">
+    <div style="display: flex; flex-direction: column; gap: 6px; align-items: flex-end; text-align: right"><span>© 2026 Felicity by Hot Mess LLC. All rights reserved.</span><span><a href="https://hotmess.llc" style="color: #F5C53D; text-decoration: none">Hot Mess LLC</a> · Nashville, TN</span></div>
+  </div>
+</footer>
+
+</div>
 </body>
 </html>
